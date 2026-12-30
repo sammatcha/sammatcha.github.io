@@ -6,6 +6,15 @@ import ExternalLinkIcon from "./ExternalLinkIcon";
 const featuredProjects = [
     {
         id:1, 
+        image: '/images/project/still-up.webp',
+        name: 'Still Up',
+        description: 'Patch-notes-style changelog for my projects with status cards and a tagged update feed, showing what’s in progress, still maintained, or no longer up',
+        tech: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'Vercel'],
+        github: 'https://github.com/sammatcha/still-up',
+        link: 'https://still-up-cyan.vercel.app/'
+    },
+    {
+        id:2, 
         image: '/images/project/3-1.webp',
         name: 'Stamp Calculator',
         description: 'Postage calculator that returns both retail and metered pricing for letter envelopes using the USPS API for metered pricing',
@@ -14,7 +23,7 @@ const featuredProjects = [
         link: 'https://sammatcha.github.io/stamp-calculator'
     },
     {
-        id:2, 
+        id:3, 
         image: '/images/project/9.webp',
         name: 'TCG E-Commerce Demo Site',
         description: 'Headless storefront for One Piece TCG and Pokémon with dynamic collection routes, GraphQL product queries, and responsive UI.',
@@ -23,7 +32,7 @@ const featuredProjects = [
         link: 'https://tcg-store-web.vercel.app/'
     },
     {
-        id:3, 
+        id:4, 
         image: '/images/project/1.webp',
         name: 'AI resume matcher',
         description: 'CLI tool that analyzes job postings and recommends the best-fit resume bullets and projects from a personal bank using Claude API',
@@ -70,7 +79,8 @@ const projects = [
         github: 'https://github.com/sammatcha/job-finder',
     },
 ]
-export default function Gallery(){
+export default function 
+Gallery(){
     return(
         <div>
             <div className="flex flex-col items-center justify-center mx-auto w-full">
@@ -80,7 +90,7 @@ export default function Gallery(){
             <div className="mb-3 md:mb-4">
                 <p className="text-sm tracking-widest uppercase text-slate-300"> - Featured</p>
             </div>
-            <div className="grid grid-cols-1 lg:grid-cols-3 gap-5 md:gap-6 mb-12 md:mb-16">
+            <div className="grid grid-cols-1 lg:grid-cols-4 gap-5 md:gap-6 mb-12 md:mb-16">
                 {featuredProjects.map((featured) => (
                 <div
                     key={featured.id}
